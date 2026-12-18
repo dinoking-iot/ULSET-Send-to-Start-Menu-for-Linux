@@ -60,4 +60,4 @@ Shortcuts are created based on the following order of system priority:
 
    
 download  
-https://github.com/dinoking-iot/ULSET-Send-to-Start-Menu-for-Linux/releases/tag/Ulsetv16
+https://github.com/dinoking-iot/ULSET-Send-to-Start-Menu-for-Linux/releases/tag/Ulsetv16up17122026
