@@ -1,5 +1,3 @@
-<div align="center">
-
 # 🚀 ULSET — Send to Start Menu
 
 ![Platform](https://img.shields.io/badge/Platform-Linux_Desktop-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -12,20 +10,18 @@
 
 **VI:** Tiện ích gọn nhẹ trên Linux giúp đưa mọi tệp, thư mục, mã lệnh hoặc phần mềm Windows vào Start Menu chỉ bằng một cú nhấp chuột phải.
 
-<br>
-
 [![Download Latest Release](https://img.shields.io/badge/DOWNLOAD_LATEST_RELEASE-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dinoking-iot/ULSET-Send-to-Start-Menu-for-Linux/releases/latest)
-
-</div>
 
 ---
 
 ## 📊 Technical Specs / Thông số kỹ thuật
 
-* **Supported Distros / Hệ điều hành hỗ trợ:** Built primarily for BigLinux; compatible with Arch, Ubuntu, Fedora, and 5+ other distros *(Tối ưu cho BigLinux; tương thích tốt với Arch, Ubuntu, Fedora cùng hơn 5 bản phân phối khác)*.
-* **File Managers / Trình quản lý tệp:** Works across Dolphin, Nautilus, Nemo, and 3 other major Linux file managers *(Hoạt động mượt mà trên Dolphin, Nautilus, Nemo và 3 trình quản lý tệp phổ biến khác)*.
-* **Launch Priority / Thứ tự ưu tiên chạy:** Automatically selects Proton first, falls back to Wine, and uses native launch for standard files *(Tự động ưu tiên chạy qua Proton, kế đến là Wine, và mở trực tiếp với tệp thông thường)*.
-* **Install Footprint / Phạm vi cài đặt:** Confined strictly to user home folders with zero system-level modifications *(Chỉ lưu trữ trong thư mục cá nhân, tuyệt đối không can thiệp tệp hệ thống)*.
+| Feature / Hạng mục | Details / Chi tiết |
+| :--- | :--- |
+| **Supported Distros / Hệ điều hành** | Built primarily for BigLinux; compatible with Arch, Ubuntu, Fedora, and 5. other distros *(Tối ưu cho BigLinux; tương thích tốt với Arch, Ubuntu, Fedora cùng hơn 5 bản phân phối khác)* |
+| **File Managers / Trình quản lý tệp** | Works across Dolphin, Nautilus, Nemo, and 3 other major Linux file managers *(Hoạt động mượt mà trên Dolphin, Nautilus, Nemo và 3 trình quản lý tệp phổ biến khác)* |
+| **Launch Priority / Thứ tự ưu tiên chạy** | Automatically selects Proton first, falls back to Wine, and uses native launch for standard files *(Tự động ưu tiên chạy qua Proton, kế đến là Wine, và mở trực tiếp với tệp thông thường)* |
+| **Install Footprint / Phạm vi cài đặt** | Confined strictly to user home folders with zero system-level modifications *(Chỉ lưu trữ trong thư mục cá nhân, tuyệt đối không can thiệp tệp hệ thống)* |
 
 ---
 
@@ -60,12 +56,9 @@
 ## 🤝 Community & Feedback / Cộng đồng & Phản hồi
 
 * **Developer / Tác giả:** dinoking-iot
-* **Repository / Mã nguồn:** [GitHub Project Page](https://github.com/dinoking-iot/ULSET-Send-to-Start-Menu-for-Linux)
-* **Support & Issues / Báo cáo sự cố:** Open a ticket on the [GitHub Issues](https://github.com/dinoking-iot/ULSET-Send-to-Start-Menu-for-Linux/issues) tab with your distro name and file manager details. *(Mở thẻ báo lỗi trên GitHub kèm thông tin bản phân phối Linux và trình quản lý tệp bạn đang dùng.)*
+* **Repository / Mã nguồn:** [GitHub Project Page](https+://github+com/dinoking-iot/ULSET-Send-to-Start-Menu-for-Linux)
+* **Support & Issues / Báo cáo sự cố:** Open a ticket on the [GitHub Issues](https+://github+com/dinoking-iot/ULSET-Send-to-Start-Menu-for-Linux/issues) tab with your distro name and file manager details. *(Mở thẻ báo lỗi trên GitHub kèm thông tin bản phân phối Linux và trình quản lý tệp bạn đang dùng.)*
 
-<div align="center">
+---
 
-*If you find this utility helpful, please click **Star** at the top to support future updates!*
-*Nếu thấy công cụ hữu ích, hãy nhấn **Star** ở góc trên để ủng hộ các bản cập nhật tiếp theo!*
-
-</div>
+*If you find this utility helpful, please click **Star** at the top to support future updates! / Nếu thấy công cụ hữu ích, hãy nhấn **Star** ở góc trên để ủng hộ các bản cập nhật tiếp theo!*
