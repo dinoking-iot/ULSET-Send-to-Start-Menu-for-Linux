@@ -14,7 +14,7 @@
 
 <br>
 
-[![Download Latest Release](https://img.shields.io/badge/DOWNLOAD_LATEST_RELEASE-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dinoking-iot/ULSET-Send-to-Start-Menu-for-Linux/releases/lastest)
+[![Download Latest Release](https://img.shields.io/badge/DOWNLOAD_LATEST_RELEASE-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dinoking-iot/ULSET-Send-to-Start-Menu-for-Linux/releases/latest)
 
 </div>
 
