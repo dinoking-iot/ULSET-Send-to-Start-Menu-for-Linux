@@ -38,3 +38,12 @@
 2. **Launch Setup / Khởi chạy cài đặt:** Double-click the script in your file manager, or make it executable and run it in your terminal: *(Nhấp đúp vào tệp trong trình quản lý tệp, hoặc cấp quyền thực thi và chạy qua Terminal:)*
    ```bash
    chmod +x send_to_startmenu.sh && ./send_to_startmenu.sh
+   
+3. Configure or Uninstall / Thiết lập hoặc Gỡ bỏ: Choose option 1 in the menu (or pass --install --yes) to set up automatically, or run --uninstall anytime to clean up completely. (Chọn phím 1 trong menu hoặc dùng tham số --install --yes để cài tự động, và dùng --uninstall bất cứ lúc nào để gỡ sạch.)     
+  
+
+🤝 Community & Feedback / Cộng đồng & Phản hồi
+
+• Developer / Tác giả: dinoking
+• Issue Reports / Báo cáo sự cố: Share your distro name and file manager details on GitHub Issues or with the community at facebook.com. (Gửi thông tin bản phân phối Linux và trình quản lý tệp tại mục GitHub Issues hoặc nhóm hỗ trợ trên Facebook.)
+If you find this project helpful, please click Star at the top to support future updates! / Nếu thấy dự án hữu ích, hãy nhấn Star ở góc trên để ủng hộ các bản cập nhật tiếp theo!
