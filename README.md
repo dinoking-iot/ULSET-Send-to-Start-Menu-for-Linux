@@ -1,11 +1,17 @@
 # 🚀 ULSET — "Send to Start Menu" for Linux 
 
+---
+
 Công cụ đưa mọi file, thư mục và ứng dụng Windows (.exe) vào Start Menu Linux chỉ bằng một cú click chuột phải!
 Tired of manually writing .desktop files just to launch portable Windows apps or local scripts from your Linux application menu? ULSET (Universal Linux Shortcut Environment Tool) automates the entire process cleanly, safely, and right from your file manager's context menu.
 
 Chán ngấy việc phải tự gõ file .desktop thủ công chỉ để mở một ứng dụng Windows portable hay file script từ Start Menu trên Linux? ULSET tự động hóa toàn bộ quy trình này một cách gọn gàng, an toàn và tích hợp thẳng vào menu chuột phải của trình quản lý tệp.
 
+---
+
 ✨ KEY FEATURES / TÍNH NĂNG NỔI BẬT
+
+---
 
 🖱️ One-Click Right-Click Integration / Tích hợp Chuột phải Tiện lợi
 
@@ -34,15 +40,21 @@ Cơ chế kiểm tra định dạng tệp thông minh giúp các tài liệu lư
 Built with priority for BigLinux, and works seamlessly across Arch, Manjaro, Ubuntu, Debian, Mint, Zorin, Fedora, openSUSE and file managers like Dolphin, Nautilus, Nemo, Caja, Thunar, PCManFM.
 Tối ưu ưu tiên cho BigLinux, đồng thời tương thích mượt mà với Arch, Manjaro, Ubuntu, Debian, Mint, Zorin, Fedora, openSUSE cùng các trình quản lý tệp phổ biến như Dolphin, Nautilus, Nemo, Caja, Thunar, PCManFM.
 
+---
+
 ⚡ HOW TO USE / HƯỚNG DẪN SỬ DỤNG
+
+---
 
 1️⃣ Download & Run / Tải về & Chạy:
 
 Double-click send_to_startmenu.sh from your file manager (it automatically opens a terminal) or run via CLI:
 Nhấp đúp vào tệp send_to_startmenu.sh trong trình quản lý tệp (tự động mở cửa sổ dòng lệnh) hoặc chạy qua Terminal:
+
 ```bash
 chmod +x send_to_startmenu.sh && ./send_to_startmenu.sh
 ```
+
 2️⃣ Install / Cài đặt:
 
 Choose option 1 (Install / Update) in the interactive menu, or run unattended with ./send_to_startmenu.sh --install --yes. An automatic self-test verifies everything works end-to-end.
@@ -58,6 +70,7 @@ Shortcuts are created based on the following order of system priority:
 2. wine
 3. normal
 
-   
+---
+
 download  
 https://github.com/dinoking-iot/ULSET-Send-to-Start-Menu-for-Linux/releases/tag/Ulsetv16up17122026
