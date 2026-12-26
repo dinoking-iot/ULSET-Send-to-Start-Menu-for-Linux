@@ -1,4 +1,5 @@
 <div align="center">
+  
 # 🚀 ULSET — Send to Start Menu
 
 ![Platform](https://img.shields.io/badge/Platform-Linux_Desktop-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -10,10 +11,13 @@
 **EN:** A lightweight Linux utility that adds any file, folder, script, or Windows program to your application menu with a single right-click.
 
 **VI:** Tiện ích gọn nhẹ trên Linux giúp đưa mọi tệp, thư mục, mã lệnh hoặc phần mềm Windows vào Start Menu chỉ bằng một cú nhấp chuột phải.
+
 <br>
+
 [![Download Latest Release](https://img.shields.io/badge/DOWNLOAD_LATEST_RELEASE-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dinoking-iot/ULSET-Send-to-Start-Menu-for-Linux/releases/latest)
 
 </div>
+
 ---
 
 ## 📊 Technical Specs / Thông số kỹ thuật
