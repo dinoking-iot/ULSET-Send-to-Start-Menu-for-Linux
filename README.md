@@ -1,9 +1,9 @@
 # 🚀 ULSET — "Send to Start Menu" for Linux 
 
-Công cụ đưa mọi file, thư mục và ứng dụng Windows (.exe) vào Start Menu Linux chỉ bằng một cú click chuột phải!
+> Công cụ đưa mọi file, thư mục và ứng dụng Windows (.exe) vào Start Menu Linux chỉ bằng một cú click chuột phải!
 Tired of manually writing .desktop files just to launch portable Windows apps or local scripts from your Linux application menu? ULSET (Universal Linux Shortcut Environment Tool) automates the entire process cleanly, safely, and right from your file manager's context menu.
 
-Chán ngấy việc phải tự gõ file .desktop thủ công chỉ để mở một ứng dụng Windows portable hay file script từ Start Menu trên Linux? ULSET tự động hóa toàn bộ quy trình này một cách gọn gàng, an toàn và tích hợp thẳng vào menu chuột phải của trình quản lý tệp.
+> Chán ngấy việc phải tự gõ file .desktop thủ công chỉ để mở một ứng dụng Windows portable hay file script từ Start Menu trên Linux? ULSET tự động hóa toàn bộ quy trình này một cách gọn gàng, an toàn và tích hợp thẳng vào menu chuột phải của trình quản lý tệp.
 
 ---
 
