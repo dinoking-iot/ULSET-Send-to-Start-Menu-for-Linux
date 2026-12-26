@@ -8,9 +8,9 @@
 ![Scope](https://img.shields.io/badge/Install-User_Space_Only-blue?style=for-the-badge)
 ![Root](https://img.shields.io/badge/Root-Not_Required-orange?style=for-the-badge)
 
-**EN:** A lightweight Linux utility that adds any file, folder, script, or Windows program to your application menu with a single right-click.
+> **EN:** A lightweight Linux utility that adds any file, folder, script, or Windows program to your application menu with a single right-click.
 
-**VI:** Tiện ích gọn nhẹ trên Linux giúp đưa mọi tệp, thư mục, mã lệnh hoặc phần mềm Windows vào Start Menu chỉ bằng một cú nhấp chuột phải.
+> **VI:** Tiện ích gọn nhẹ trên Linux giúp đưa mọi tệp, thư mục, mã lệnh hoặc phần mềm Windows vào Start Menu chỉ bằng một cú nhấp chuột phải.
 
 <br>
 
