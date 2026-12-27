@@ -40,7 +40,13 @@
    chmod +x send_to_startmenu.sh && ./send_to_startmenu.sh
    
 3. Configure or Uninstall / Thiết lập hoặc Gỡ bỏ: Choose option 1 in the menu (or pass --install --yes) to set up automatically, or run --uninstall anytime to clean up completely. (Chọn phím 1 trong menu hoặc dùng tham số --install --yes để cài tự động, và dùng --uninstall bất cứ lúc nào để gỡ sạch.)     
-  
+
+<div align="center">
+<a href="https://github.com/dinoking-iot/ULSET-Send-to-Start-Menu-for-Linux/releases/latest">
+<img src="https://img.shields.io/badge/DOWNLOAD_LATEST_RELEASE-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Release" />
+</a>
+</div>
+<br>
 
 🤝 Community & Feedback / Cộng đồng & Phản hồi
 
