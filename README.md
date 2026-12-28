@@ -2,6 +2,7 @@
   <h1>🚀 ULSET — Send to Start Menu</h1>
   <p>
     <img src="https://img.shields.io/badge/Platform-Linux_Desktop-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Platform" />
+    <img src="https://img.shields.io/github/v/release/dinoking-iot/ulset-send-to-start-menu-for-linux?style=for-the-badge&label=Version&color=blue&display_name=release" alt="Version" />
     <img src="https://img.shields.io/badge/Runtime-Proton_%2B_Wine-7A0C2E?style=for-the-badge&logo=wine&logoColor=white" alt="Runtime" />
     <img src="https://img.shields.io/badge/Core-Pure_Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Core" />
     <img src="https://img.shields.io/badge/Install-User_Space_Only-blue?style=for-the-badge" alt="Install" />
@@ -49,12 +50,15 @@
    
 3. Configure or Uninstall / Thiết lập hoặc Gỡ bỏ: Choose option 1 in the menu (or pass --install --yes) to set up automatically, or run --uninstall anytime to clean up completely. (Chọn phím 1 trong menu hoặc dùng tham số --install --yes để cài tự động, và dùng --uninstall bất cứ lúc nào để gỡ sạch.)     
 
+---
+
 <div align="center">
 <a href="https://github.com/dinoking-iot/ULSET-Send-to-Start-Menu-for-Linux/releases/latest">
 <img src="https://img.shields.io/badge/DOWNLOAD_LATEST_RELEASE-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Release" />
 </a>
 </div>
-<br>
+
+---
 
 🤝 Community & Feedback / Cộng đồng & Phản hồi
 
